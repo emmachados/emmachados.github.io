@@ -638,6 +638,12 @@ main { padding-block-end: var(--space-3xl); }
   .foot__inner > .foot__icons { grid-column: 1 / -1; grid-row: 2; gap: var(--space-xs); }
   .foot__inner > .foot__note { grid-column: 1 / -1; grid-row: 3; }
 }
+@media (max-width: 45rem) {
+  .foot__inner > .sprites { grid-column: 1 / -1; grid-row: 1; justify-self: end; }
+  .foot__inner > .foot__reach { grid-row: 2; }
+  .foot__inner > .foot__icons { grid-row: 3; }
+  .foot__inner > .foot__note { grid-row: 4; }
+}
 
 .sprite--idle {
   --w: 26; --h: 25; --steps: 27;
@@ -790,6 +796,83 @@ main { padding-block-end: var(--space-3xl); }
   animation-timing-function: steps(9);
 }
 @keyframes anim-trubbish-rotate {
+  to { background-position: calc(var(--w) * var(--s) * var(--steps) * -1px) 0; }
+}
+
+.sprite--p-idle {
+  --w: 18; --h: 24; --steps: 10;
+  background-image: url("/static/img/porygon2-idle.png");
+  animation-name: anim-porygon2-idle;
+  animation-duration: 0.67s;
+  animation-timing-function: steps(10);
+}
+@keyframes anim-porygon2-idle {
+  to { background-position: calc(var(--w) * var(--s) * var(--steps) * -1px) 0; }
+}
+
+.sprite--p-walk {
+  --w: 18; --h: 24; --steps: 4;
+  background-image: url("/static/img/porygon2-walk.png");
+  animation-name: anim-porygon2-walk;
+  animation-duration: 0.67s;
+  animation-timing-function: steps(4);
+}
+@keyframes anim-porygon2-walk {
+  to { background-position: calc(var(--w) * var(--s) * var(--steps) * -1px) 0; }
+}
+
+.sprite--p-double {
+  --w: 44; --h: 19; --steps: 36;
+  background-image: url("/static/img/porygon2-double.png");
+  animation-name: anim-porygon2-double;
+  animation-duration: 0.6s;
+  animation-timing-function: steps(36);
+}
+@keyframes anim-porygon2-double {
+  to { background-position: calc(var(--w) * var(--s) * var(--steps) * -1px) 0; }
+}
+
+.sprite--p-charge {
+  --w: 19; --h: 24; --steps: 10;
+  background-image: url("/static/img/porygon2-charge.png");
+  animation-name: anim-porygon2-charge;
+  animation-duration: 0.33s;
+  animation-timing-function: steps(10);
+}
+@keyframes anim-porygon2-charge {
+  to { background-position: calc(var(--w) * var(--s) * var(--steps) * -1px) 0; }
+}
+
+.sprite--p-withdraw {
+  --w: 19; --h: 22; --steps: 10;
+  background-image: url("/static/img/porygon2-withdraw.png");
+  animation-name: anim-porygon2-withdraw;
+  animation-duration: 0.33s;
+  animation-timing-function: steps(10);
+}
+@keyframes anim-porygon2-withdraw {
+  to { background-position: calc(var(--w) * var(--s) * var(--steps) * -1px) 0; }
+}
+
+.sprite--p-sleep {
+  --w: 22; --h: 22; --steps: 22;
+  background-image: url("/static/img/porygon2-sleep.png");
+  animation-name: anim-porygon2-sleep;
+  animation-duration: 1.47s;
+  animation-timing-function: steps(22);
+}
+@keyframes anim-porygon2-sleep {
+  to { background-position: calc(var(--w) * var(--s) * var(--steps) * -1px) 0; }
+}
+
+.sprite--p-rotate {
+  --w: 28; --h: 23; --steps: 9;
+  background-image: url("/static/img/porygon2-rotate.png");
+  animation-name: anim-porygon2-rotate;
+  animation-duration: 0.3s;
+  animation-timing-function: steps(9);
+}
+@keyframes anim-porygon2-rotate {
   to { background-position: calc(var(--w) * var(--s) * var(--steps) * -1px) 0; }
 }
 

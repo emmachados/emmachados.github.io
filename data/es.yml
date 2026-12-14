@@ -154,6 +154,7 @@ course:
   recommended_reading: Bibliografía recomendada
   further_reading: Bibliografía para ampliar
   after_session: Diapositivas después de la sesión
+  explanation: Diapositivas de la explicación de la lectura
   links: Vídeo, audio y datos
   kind:
     video: Vídeo
@@ -191,6 +192,7 @@ ui:
   email: Correo
   sprite_alt: Un sprite de Wigglytuff
   sprite_alt_2: Un sprite de Trubbish
+  sprite_alt_3: Un sprite de Porygon2
   sprite_credit: >-
     Los sprites del pie proceden del archivo SpriteCollab de PMD Collab, donde
     se atribuyen a Chunsoft y a PowerCristal. Pokémon es una marca de Nintendo,

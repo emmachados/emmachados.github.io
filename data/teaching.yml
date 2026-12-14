@@ -18,6 +18,19 @@
   institution: Universidad de Salamanca
   years: "2026-2027"
 
+- id: upcb-espanol-secretariado
+  kind: university
+  role:
+    en: Guest lecturer
+    es: Profesora invitada
+  course: "Língua Estrangeira B I - Espanhol"
+  programme: Licenciatura em Secretariado
+  institution: Universidade Politécnica de Castelo Branco
+  years: "2026-2027"
+  detail:
+    en: Four Spanish sessions for first-year students. The first two work on describing people, families and the workplace, with gender and LGTBQ+ diversity as the theme; the other two on planning an office Christmas party.
+    es: Cuatro sesiones de español para estudiantes de primer curso. En las dos primeras se trabajan las personas, las familias y el trabajo desde la diversidad de género y LGTBQ+; en las otras dos, la organización de una fiesta de Navidad en la oficina.
+
 - id: usal-linguistica-general
   kind: university
   role:

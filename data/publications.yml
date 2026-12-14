@@ -29,6 +29,20 @@
   lines: [clinical]
   lang: es
 
+- id: routledge-dementia-2027
+  type: chapter
+  year: 2027
+  status: forthcoming
+  authors: ["Ivanova, O.", "García Piñuela, E.", "Machado de Souza, E."]
+  title: "Alzheimer's disease: Understanding communicative constraints during intervention"
+  container: "Discourse across the dementia spectrum"
+  editors: ["Cummings, L.", "Varela Suárez, A."]
+  publisher: Routledge
+  peer_reviewed: true
+  indicators: []
+  lines: [clinical]
+  lang: en
+
 - id: kkf-2026
   type: article
   year: 2026
@@ -79,6 +93,22 @@
   lines: [transqueer, discourse]
   lang: en
   featured: true
+
+- id: ua-ele-2026
+  type: chapter
+  year: 2026
+  status: published
+  authors: ["Hernández González, G.", "Machado de Souza, E."]
+  title: "Inteligencia artificial aplicada a corpus de ELE: predictibilidad del nivel MCER"
+  container: "Investigaciones interdisciplinares en lingüística teórica y aplicada"
+  editors: ["Pastor Cesteros, S.", "Rodríguez-Lifante, A.", "Galindo Merino, M. M."]
+  pages: "213-223"
+  publisher: Universidad de Alicante
+  url: https://hdl.handle.net/10045/171956
+  peer_reviewed: true
+  indicators: []
+  lines: [technology]
+  lang: es
 
 - id: maricorners-2025
   type: article

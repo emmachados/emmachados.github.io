@@ -8,7 +8,7 @@
 <p class="doc__intro">{{ course.detail[lang] }}</p>
 
 <p class="entry__meta entry__meta--stack course__meta">
-  <span class="f">{{ course.institution }}</span><span class="f">{{ course.years }}</span><span class="f">{{ course.hours }} {{ t.teaching.hours }}</span>
+  <span class="f">{{ course.institution }}</span><span class="f">{{ course.years }}</span><span class="f">{{ (course.hours | string).replace('.', ',') if lang == 'es' else course.hours }} {{ t.teaching.hours }}</span>
 </p>
 
 {% macro reference(r) %}
@@ -21,7 +21,7 @@
 
 {% for s in course.sessions %}
 <section class="sec">
-  <h2 class="sec__title">{{ t.course.session }} {{ s.n }}. {{ s.title[lang] }}</h2>
+  <h2 class="sec__title">{% if s.get('n') %}{{ t.course.session }} {{ s.n }}. {% endif %}{{ s.title[lang] }}</h2>
 
   <p class="materials">
     {% if s.get('deck') %}
@@ -31,6 +31,12 @@
     <span class="mark">{{ t.course.after_session }}</span>
     {% endif %}
   </p>
+  {% if s.get('explanation') %}
+  <p class="materials">
+    <a href="/static/teaching/{{ s.explanation }}" download>{{ t.course.explanation }}</a>
+    <span class="mark">PDF, {{ s.explanation_pages }} {{ t.course.pages }}</span>
+  </p>
+  {% endif %}
 
   {% for key in ['set', 'recommended', 'further'] if s.reading.get(key) %}
   <h3 class="sec__sub">{{ t.course[key ~ '_reading'] }}</h3>

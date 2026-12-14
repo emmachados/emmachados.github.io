@@ -301,7 +301,7 @@ def main():
 
 
     missing = [f"{p}-{a}.png" for a in set(data["sprites"].values())
-               for p in ("sprite", "trubbish")
+               for p in ("sprite", "trubbish", "porygon2")
                if not (ROOT / "static" / "img" / f"{p}-{a}.png").exists()]
     if missing:
         sys.exit("missing sprite strips: " + ", ".join(sorted(missing)))
