@@ -47,7 +47,7 @@ and TeX Live, runs `build.py --cv`, and publishes `_site/` through GitHub Pages.
 | --- | --- |
 | `build.py`, `templates/`, `cv/cv.tex.j2`, the stylesheets under `static/css/` | MIT |
 | The prose of the site, the YAML corpus under `data/`, both CV PDFs | CC BY 4.0 |
-| The slide decks under `static/teaching/` | CC BY-NC-SA 4.0 |
+| The slide decks under `static/teaching/` | CC BY-NC-SA 4.0, except photos and texts credited in a deck to others |
 | Footer sprites under `static/img/`, from PMD Collab's SpriteCollab archive | CC BY-NC 4.0, characters trademarked by Nintendo, Creatures and Game Freak |
 | Academicons glyphs inlined in `templates/partials/icons.html.j2` | SIL OFL 1.1 for the artwork, MIT for the code |
 | GitHub mark from Octicons, inlined in the same file | MIT, © GitHub Inc. The mark is a GitHub trademark |
