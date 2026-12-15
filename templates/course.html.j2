@@ -8,7 +8,7 @@
 <p class="doc__intro">{{ course.detail[lang] }}</p>
 
 <p class="entry__meta entry__meta--stack course__meta">
-  <span class="f">{{ course.institution }}</span><span class="f">{{ course.years }}</span><span class="f">{{ (course.hours | string).replace('.', ',') if lang == 'es' else course.hours }} {{ t.teaching.hours }}</span>
+  <span class="f">{{ course.institution }}</span><span class="f">{{ course.years }}</span>{% if course.get('hours') %}<span class="f">{{ (course.hours | string).replace('.', ',') if lang == 'es' else course.hours }} {{ t.teaching.hours }}</span>{% endif %}
 </p>
 
 {% macro reference(r) %}
@@ -38,10 +38,11 @@
   </p>
   {% endif %}
 
-  {% for key in ['set', 'recommended', 'further'] if s.reading.get(key) %}
+  {% set rd = s.get('reading') or {} %}
+  {% for key in ['set', 'recommended', 'further'] if rd.get(key) %}
   <h3 class="sec__sub">{{ t.course[key ~ '_reading'] }}</h3>
   <ul class="reading">
-    {% for r in s.reading[key] %}{{ reference(r) }}{% endfor %}
+    {% for r in rd[key] %}{{ reference(r) }}{% endfor %}
   </ul>
   {% endfor %}
 
@@ -62,8 +63,10 @@
 </section>
 {% endfor %}
 
-<p class="aside">{{ t.course.materials_licence }}</p>
+<p class="aside">{{ course.licence[lang] if course.get('licence') else t.course.materials_licence }}</p>
+{% if course.sessions | selectattr('reading', 'defined') | list %}
 <p class="aside">{{ t.course.reading_note }}</p>
+{% endif %}
 <p class="more"><a class="tlink" href="{{ path_for('teaching') }}">{{ t.course.back }}</a></p>
 </div>
 {% endblock %}

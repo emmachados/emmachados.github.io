@@ -26,7 +26,7 @@
         {% if e.detail %}<p class="entry__detail">{{ e.detail[lang] }}</p>{% endif %}
         {% if e.hours %}<p class="entry__marks"><span class="mark mark--hours">{{ e.hours }} {{ t.teaching.hours }}</span></p>{% endif %}
         {% for c in courses if c.teaching_id == e.id %}
-        <p class="materials"><a href="{{ path_for(c.page) }}">{{ t.teaching.course_page }}</a></p>
+        <p class="materials"><a href="{{ path_for(c.page) }}">{{ t.teaching.course_page if c.sessions | selectattr('reading', 'defined') | list else t.course.materials }}</a></p>
         {% endfor %}
         {% if e.materials %}
         <ul class="materials">

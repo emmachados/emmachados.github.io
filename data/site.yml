@@ -57,3 +57,4 @@ pages:
   cv:           {en: "/cv/",           es: "/es/cv/",              nav: true}
   course_mq:    {en: "/teaching/metodologias-queer/", es: "/es/docencia/metodologias-queer/", nav: false, template: course}
   course_lt:    {en: "/teaching/linguistica-teorica/", es: "/es/docencia/linguistica-teorica/", nav: false, template: course}
+  course_cb:    {en: "/teaching/espanol-castelo-branco/", es: "/es/docencia/espanol-castelo-branco/", nav: false, template: course}
