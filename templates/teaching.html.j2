@@ -1,11 +1,12 @@
 {% extends "base.html.j2" %}
 {% block title %}{{ t.teaching.title }}, {{ site.name }}{% endblock %}
+{% block description %}{{ t.teaching.intro }}{% endblock %}
 {% block main %}
 <div class="doc">
 <h1 class="doc__title">{{ t.teaching.title }}</h1>
 <p class="doc__intro">{{ t.teaching.intro }}</p>
 
-{% if teaching | selectattr('materials') | list %}
+{% if courses %}
 <p class="aside">{{ t.teaching.materials_note }}</p>
 {% endif %}
 
@@ -19,9 +20,9 @@
     <li class="entry entry--teach">
       <p class="entry__when">{{ e.years }}{% if e.dates %}<span class="entry__dates">{{ e.dates[lang] }}</span>{% endif %}</p>
       <div class="entry__body">
-        <p class="entry__title">{{ e.course or e.role[lang] }}</p>
+        <p class="entry__title"{% if e.course %}{{ lang_attr(e.lang or 'es') }}{% endif %}>{{ e.course or e.role[lang] }}</p>
         <p class="entry__meta entry__meta--stack">
-          {% if e.course %}<span class="f f--role">{{ e.role[lang] }}</span>{% endif %}{% if e.module %}<span class="f f--module">{{ e.module }}</span>{% endif %}{% if e.programme %}<span class="f f--venue">{{ e.programme }}</span>{% endif %}<span class="f f--org">{{ e.institution }}</span>
+          {% if e.course %}<span class="f f--role">{{ e.role[lang] }}</span>{% endif %}{% if e.module %}<span class="f f--module"{{ lang_attr('es') }}>{{ e.module }}</span>{% endif %}{% if e.programme %}<span class="f f--venue"{{ lang_attr(e.lang or 'es') }}>{{ e.programme }}</span>{% endif %}<span class="f f--org">{{ e.institution }}</span>
         </p>
         {% if e.detail %}<p class="entry__detail">{{ e.detail[lang] }}</p>{% endif %}
         {% if e.hours %}<p class="entry__marks"><span class="mark mark--hours">{{ e.hours }} {{ t.teaching.hours }}</span></p>{% endif %}

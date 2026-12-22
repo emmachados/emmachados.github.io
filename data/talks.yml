@@ -3,6 +3,7 @@
   date_end: 2026-10-09
   authors: ["Machado de Souza, E."]
   title: "Voicing femininity: Acoustic pathways in transfeminine Spanish speech"
+  lang: en
   event: XL Congreso Internacional de la Asociación de Jóvenes Lingüistas
   host: Universidad de Salamanca
   kind: oral
@@ -12,6 +13,7 @@
   date_end: 2026-09-04
   authors: ["Machado de Souza, E.", "Vinagre Vázquez, J."]
   title: "What’s in a (trans) name? Indirect sociolinguistic profiling of personal names chosen by trans individuals in Spain"
+  lang: en
   event: Lavender Languages and Linguistics 32
   host: University of Edinburgh
   kind: oral
@@ -21,6 +23,7 @@
   date_end: 2026-01-29
   authors: ["Ochoa Obeso, E.", "Machado de Souza, E."]
   title: "Estereotipos sobre neurodivergencia en LLM: análisis sociolingüístico en español"
+  lang: es
   event: LIV Simposio de la Sociedad Española de Lingüística
   host: CSIC-CCHS
   kind: oral
@@ -30,6 +33,7 @@
   date_end: 2026-01-29
   authors: ["Ivanova, O.", "García-Piñuela, E.", "Machado de Souza, E."]
   title: "La organización cognitiva de los topónimos en hablantes mayores con demencia: un estudio computacional"
+  lang: es
   event: LIV Simposio de la Sociedad Española de Lingüística
   host: CSIC-CCHS
   kind: oral
@@ -39,6 +43,7 @@
   date_end: 2026-02-13
   authors: ["Machado de Souza, E."]
   title: "Patrones entonativos en hablantes transfemeninas"
+  lang: es
   event: VI Jornadas Fonética Open Days
   host: Universidad de Salamanca
   kind: oral
@@ -48,6 +53,7 @@
   date_end: 2026-01-15
   authors: ["Machado de Souza, E."]
   title: "Acústica y percepción de la feminidad en la voz transfemenina"
+  lang: es
   event: X Congreso Internacional de Fonética Experimental
   host: Universidad de Córdoba
   kind: oral
@@ -57,6 +63,7 @@
   date_end: 2025-10-03
   authors: ["Machado de Souza, E."]
   title: "¿Qué voz esperas escuchar? Procesamiento de incongruencias entre imagen y voz con EEG"
+  lang: es
   event: XXXIX Congreso Internacional de la Asociación de Jóvenes Lingüistas
   host: Euskal Herriko Unibertsitatea
   kind: oral
@@ -66,6 +73,7 @@
   date_end: 2025-09-26
   authors: ["Machado de Souza, E."]
   title: "La modulación vocal y el movimiento tradwife: el caso de Rocío Bueno"
+  lang: es
   event: IV Jornadas Internacionales de Jóvenes Investigadores INNOVA-Salamanca
   host: Universidad de Salamanca
   kind: oral
@@ -76,6 +84,7 @@
   date_end: 2025-06-28
   authors: ["Fernández Juncal, C.", "García Alonso, J. L.", "Machado de Souza, E."]
   title: "Communikite: un rompehielos cultural y lingüístico"
+  lang: es
   event: VIII Congreso Internacional del Español en Castilla y León «Español para todos»
   host: Junta de Castilla y León
   kind: invited
@@ -85,6 +94,7 @@
   date_end: 2025-06-13
   authors: ["Vergés Bonaventura, A.", "Machado de Souza, E."]
   title: "Navegando entre redes de palabras. Accesibilidad léxica y cambios semánticos en el envejecimiento"
+  lang: es
   panel: "Lengua y demencia: el estudio de las alteraciones del lenguaje al servicio de la teoría lingüística"
   event: XVI Congreso Internacional de Lingüística General
   host: Universitat d'Alacant
@@ -95,6 +105,7 @@
   date_end: 2025-06-13
   authors: ["Hernández González, G.", "Machado de Souza, E."]
   title: "Inteligencia artificial aplicada a corpus de ELE: predictibilidad del nivel MCER"
+  lang: es
   event: XVI Congreso Internacional de Lingüística General
   host: Universitat d'Alacant
   kind: oral
@@ -104,6 +115,7 @@
   date_end: 2025-05-17
   authors: ["Machado de Souza, E."]
   title: "De la patologización a la despatologización: transformaciones semánticas en la terminología clínica sobre diversidad sexual y de género"
+  lang: es
   event: 16th International Conference on Corpus Linguistics
   host: Universidad de Salamanca
   kind: oral
@@ -112,6 +124,7 @@
   date_start: 2025-05-02
   authors: ["Machado de Souza, E."]
   title: "Discourse constructions of trans identities in Spanish social campaigns"
+  lang: en
   event: BAAL Language, Gender and Sexuality SIG annual event
   host: Manchester Metropolitan University
   kind: oral
@@ -121,6 +134,7 @@
   date_end: 2025-04-04
   authors: ["Machado de Souza, E."]
   title: "Construcción de identidad y prácticas lingüísticas en comunidades neurodivergentes en línea"
+  lang: es
   event: 42.º Congreso Internacional de la Asociación Española de Lingüística Aplicada
   host: Universitat de les Illes Balears
   kind: oral
@@ -130,6 +144,7 @@
   date_end: 2025-04-04
   authors: ["Machado de Souza, E."]
   title: "Desenmascarando el discurso de odio: análisis crítico de la representación de personas trans en discursos políticos y legislativos"
+  lang: es
   event: 42.º Congreso Internacional de la Asociación Española de Lingüística Aplicada
   host: Universitat de les Illes Balears
   kind: oral
@@ -139,6 +154,7 @@
   date_end: 2025-04-02
   authors: ["Machado de Souza, E."]
   title: "El caso de la voz trans: información identitaria y rasgos acústicos en la percepción del género"
+  lang: es
   event: V Jornadas Fonética Open Days
   host: Universidad de Salamanca
   kind: invited
@@ -148,6 +164,7 @@
   date_end: 2025-04-02
   authors: ["Machado de Souza, E."]
   title: "¿Para qué sirven las pausas? Un estado de la cuestión sobre la función de las pausas en la comunicación humana"
+  lang: es
   event: V Jornadas Fonética Open Days
   host: Universidad de Salamanca
   kind: invited
@@ -157,6 +174,7 @@
   date_end: 2025-03-25
   authors: ["Machado de Souza, E."]
   title: "Dialogues in transition: Building bridges in the communicative relationship between trans people and healthcare professionals in Spain"
+  lang: en
   event: "HSC SIG March event: Health and science communication. Inequalities, inclusion and innovation"
   host: Online
   kind: oral
@@ -166,6 +184,7 @@
   date_end: 2026-01-29
   authors: ["Machado de Souza, E."]
   title: "Parámetros acústicos y percepción de la feminidad en voces transfemeninas: un estudio exploratorio en español peninsular"
+  lang: es
   event: LIV Simposio de la Sociedad Española de Lingüística
   host: CSIC-CCHS
   kind: oral
@@ -175,7 +194,8 @@
   date_end: 2025-01-23
   authors: ["Ivanova, O.", "Machado de Souza, E."]
   title: "ChatGPT como herramienta de apoyo para los cuidadores de personas con demencia: un estudio de alcance, precisión y soporte comunicativo"
-  event: LII Simposio Internacional de la Sociedad Española de Lingüística
+  lang: es
+  event: LIII Simposio Internacional de la Sociedad Española de Lingüística
   host: Universidad de Salamanca
   kind: oral
   lines: [clinical, technology]
@@ -184,6 +204,7 @@
   date_end: 2024-11-08
   authors: ["Hernández González, G.", "Machado de Souza, E."]
   title: "Sesgos en la construcción de clasificadores de nivel MCER sobre corpus de estudiantes de ELE"
+  lang: es
   event: "Jornadas «El acceso a la información del texto escrito: hacia un objetivo de lecturabilidad accesible»"
   host: Universidad de Salamanca
   kind: poster
@@ -193,6 +214,7 @@
   date_end: 2024-06-21
   authors: ["Machado de Souza, E."]
   title: "Redes sociales y la predicción de la depresión"
+  lang: es
   event: VII Congreso Internacional de Lingüística Clínica
   host: Universidad de Salamanca
   kind: oral
@@ -202,6 +224,7 @@
   date_end: 2024-06-21
   authors: ["Machado de Souza, E."]
   title: "Cuando la voz no lo es todo: comunicación y pragmática en el proceso de transición"
+  lang: es
   event: VII Congreso Internacional de Lingüística Clínica
   host: Universidad de Salamanca
   kind: oral
@@ -211,6 +234,7 @@
   date_end: 2024-03-08
   authors: ["Ivanova, O.", "Machado de Souza, E."]
   title: "Aplicaciones de la fonética en el ámbito clínico: de variables discriminantes a biomarcadores precisos"
+  lang: es
   event: IV Jornadas Fonética Open Days
   host: Universidad de Salamanca
   kind: invited
@@ -220,6 +244,7 @@
   date_end: 2023-03-16
   authors: ["Machado de Souza, E."]
   title: "La depresión y el habla"
+  lang: es
   event: III Jornadas Fonética Open Days
   host: Universidad de Salamanca
   kind: invited
@@ -229,6 +254,7 @@
   date_end: 2023-01-26
   authors: ["Ivanova, O.", "Machado de Souza, E."]
   title: "¿Predicen las alteraciones cognitivas la tipología del deterioro del lenguaje? Explorando los patrones de interacción cognición-lenguaje desde la perspectiva comparativa de las variantes espontánea y genética de la enfermedad de Alzheimer"
+  lang: es
   event: LI Simposio Internacional de la Sociedad Española de Lingüística
   host: Universidad de Murcia
   kind: oral
@@ -238,6 +264,7 @@
   date_end: 2023-01-26
   authors: ["Ivanova, O.", "Ochoa Obeso, E.", "Méndez Sanz, S.", "Machado de Souza, E."]
   title: "Cuando los trastornos desafían la teoría: problema de la evaluación de la competencia pragmática en poblaciones clínicas"
+  lang: es
   event: LI Simposio Internacional de la Sociedad Española de Lingüística
   host: Universidad de Murcia
   kind: oral
@@ -247,6 +274,7 @@
   date_end: 2022-05-13
   authors: ["Machado de Souza, E."]
   title: "La depresión y el habla: características fonéticas de hablantes con depresión"
+  lang: es
   event: II Jornadas Fonética Open Days
   host: Universidad de Salamanca
   kind: invited
@@ -255,6 +283,7 @@
   date_start: 2021-07-09
   authors: ["Machado de Souza, E."]
   title: "Reestructuración del paradigma preposicional del español de Cataluña: los casos de a y en en usos locativos y temporales"
+  lang: es
   event: VII Jornada de Estudios Filológicos para Jóvenes Investigadores
   host: Universidad de Salamanca
   kind: oral

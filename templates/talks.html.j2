@@ -1,5 +1,6 @@
 {% extends "base.html.j2" %}
 {% block title %}{{ t.talks.title }}, {{ site.name }}{% endblock %}
+{% block description %}{{ t.talks.intro }}{% endblock %}
 {% block main %}
 <div class="doc">
 <h1 class="doc__title">{{ t.talks.title }}</h1>

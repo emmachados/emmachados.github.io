@@ -9,6 +9,7 @@ import sys
 
 import yaml
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
+from markupsafe import Markup
 
 ROOT = pathlib.Path(__file__).parent
 DATA = ROOT / "data"
@@ -34,15 +35,15 @@ OPTIONAL = {
                      "publisher", "indicators", "status", "featured", "hold",
                      "outreach", "editors",
                      "lang"],
-    "talks": ["date_end", "panel", "award", "hold"],
+    "talks": ["date_end", "panel", "award", "hold", "lang"],
     "teaching": ["course", "programme", "module", "detail", "hours", "dates",
-                 "materials"],
+                 "materials", "lang"],
     "service": ["detail", "hold", "featured", "convened_with", "panel_title",
-                "url"],
+                "url", "lang"],
     "awards": ["detail", "of", "org"],
     "experience": ["detail", "place", "end"],
     "projects": ["funder", "contract", "scope", "pi",
-                 "year_start", "year_end"],
+                 "year_start", "year_end", "lang"],
     "education": ["detail", "work_label", "work_title"],
 }
 
@@ -132,7 +133,12 @@ def month_span_short(start, end, lang, present):
     return f"{one(start)}-{one(end)}"
 
 
-def apa(pub, t, lang, emphasise_title=False):
+def lang_attr(code, page_lang):
+
+    return Markup(f' lang="{code}"') if code and code != page_lang else ""
+
+
+def apa(pub, t, lang, emphasise_title=False, mark_lang=False):
 \
 \
 
@@ -143,10 +149,13 @@ def apa(pub, t, lang, emphasise_title=False):
 
 
     title = f"<em>{pub['title']}</em>" if pub["type"] in ("edited", "book") else pub["title"]
+    attr = lang_attr(pub.get("lang"), lang) if mark_lang else ""
     if emphasise_title:
         url = doi_url(pub)
         inner = f'<a href="{url}">{title}</a>' if url else title
-        title = f'<strong class="entry__t">{inner}</strong>'
+        title = f'<strong class="entry__t"{attr}>{inner}</strong>'
+    elif attr:
+        title = f'<span{attr}>{title}</span>'
     if pub["type"] in ("edited", "book"):
         return f"{a} ({year}). {title}. {pub['publisher']}."
 
@@ -162,7 +171,7 @@ def apa(pub, t, lang, emphasise_title=False):
             ed = f"{names} ({label}), "
         else:
             ed = ""
-        bits.append(f"{t['publications']['in']} {ed}<em>{pub['container']}</em>{pages}. {pub['publisher']}.")
+        bits.append(f"{t['publications']['in']} {ed}<em{attr}>{pub['container']}</em>{pages}. {pub['publisher']}.")
     else:
         vol = f", <em>{pub['volume']}</em>" if pub.get("volume") else ""
         iss = f"({pub['issue']})" if pub.get("issue") else ""
@@ -196,8 +205,9 @@ def context(lang, site, copy, data, preload=()):
         t=copy[lang],
         path_for=path_for,
         nav=[(pid, meta) for pid, meta in pages.items() if meta.get("nav")],
-        apa=lambda p: apa(p, copy[lang], lang, emphasise_title=True),
-        apa_plain=lambda p: apa(p, copy[lang], lang),
+        apa=lambda p: apa(p, copy[lang], lang, emphasise_title=True, mark_lang=True),
+        apa_plain=lambda p: apa(p, copy[lang], lang, mark_lang=True),
+        lang_attr=lambda code: lang_attr(code, lang),
         doi_url=doi_url,
         date_range=lambda s, e: date_range(s, e, lang),
         month_span=lambda s, e: month_span(s, e, lang, copy[lang]["cv"]["present"]),

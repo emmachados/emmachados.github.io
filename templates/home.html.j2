@@ -18,7 +18,7 @@
   </div>
   <figure class="fold__portrait">
     {% if photo %}
-    <img src="/static/{{ photo }}" alt="{{ site.name }}" width="1200" height="1600" loading="eager" fetchpriority="high">
+    <img src="/static/{{ photo }}" alt="{{ site.name }}" width="1100" height="1000" loading="eager" fetchpriority="high">
     {% else %}
     <div class="placeholder" aria-hidden="true"></div>
     {% endif %}
@@ -29,7 +29,7 @@
 <section class="sec">
   <h2 class="sec__title">{{ t.home.profile_heading }}</h2>
   <div class="intro__prose">
-    <p>{{ t.home.bio_1 }}</p>
+    <p>{{ t.home.bio_1 | replace("PR-2023", '<span class="nb">PR-2023</span>' | safe) }}</p>
     <p>{{ t.home.bio_2 }}</p>
   </div>
 </section>

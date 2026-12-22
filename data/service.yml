@@ -9,6 +9,16 @@
   years: [2026]
   url: https://ajlsalamanca2026.usal.es/
 
+- id: ajl-junta-2026
+  kind: committee
+  role:
+    en: Board member for social media and web content
+    es: Vocal de redes sociales y contenido web
+  of: Junta Directiva
+  org: Asociación de Jóvenes Lingüistas
+  years: ["2026-2027"]
+  url: https://asociacionjoveneslinguistas.org/junta-directiva/
+
 - id: maricorners5
   kind: committee
   role:
@@ -162,6 +172,7 @@
     en: Coder, Universidad de Salamanca team
     es: Codificadora del equipo de la Universidad de Salamanca
   of: "COWS-L2H, Corpus of Written Spanish of L2 and Heritage Speakers"
+  lang: en
   org: Universidad de Salamanca / University of California, Davis
   years: [2023]
   detail:

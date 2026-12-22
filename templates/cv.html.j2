@@ -24,7 +24,7 @@
         <p class="entry__title">{{ e.degree[lang] }}</p>
         <p class="entry__meta entry__meta--stack"><span class="f">{{ e.institution }}</span>{% if not e.year_end %}<span class="f">{{ t.education.in_progress }}</span>{% endif %}</p>
         {% if e.detail %}<p class="entry__detail">{{ e.detail[lang] }}</p>{% endif %}
-        {% if e.work_title %}<p class="entry__detail">{{ e.work_label[lang] }}: <em>{{ e.work_title }}</em>.</p>{% endif %}
+        {% if e.work_title %}<p class="entry__detail">{{ e.work_label[lang] }}: <em{{ lang_attr('es') }}>{{ e.work_title }}</em>.</p>{% endif %}
       </div>
     </li>
     {% endfor %}
@@ -75,7 +75,7 @@
     <li class="entry entry--teach">
       <p class="entry__when">{% if p.year_start %}{{ p.year_start }}{% if p.year_end and p.year_end != p.year_start %}–{{ p.year_end }}{% endif %}{% endif %}</p>
       <div class="entry__body">
-        <p class="entry__title">{{ p.title }}</p>
+        <p class="entry__title"{{ lang_attr(p.lang or 'es') }}>{{ p.title }}</p>
         <p class="entry__meta entry__meta--stack"><span class="f f--role">{{ p.role[lang] }}</span>{% if p.pi %}<span class="f f--pi">{{ t.cv.pi }} {{ p.pi }}</span>{% endif %}{% if p.funder %}<span class="f f--funder">{{ p.funder }}</span>{% endif %}{% if p.contract %}<span class="f f--contract">{{ p.contract[lang] }}</span>{% endif %}</p>
       </div>
     </li>
@@ -101,7 +101,7 @@
     <li class="entry">
       <p class="entry__cite">
         {{ authors(talk.authors) }} ({{ date_range(talk.date_start, talk.date_end) }}).
-        <strong class="entry__t">{{ talk.title }}</strong>. <span class="entry__venue">{{ talk.event }}</span>, {{ talk.host }}.
+        <strong class="entry__t"{{ lang_attr(talk.lang) }}>{{ talk.title }}</strong>. <span class="entry__venue">{{ talk.event }}</span>, {{ talk.host }}.
       </p>
       {% if talk.kind in t.talks.kind %}
       <p class="entry__marks"><span class="mark">{{ t.talks.kind[talk.kind] }}</span></p>
@@ -118,8 +118,8 @@
     <li class="entry entry--teach">
       <p class="entry__when">{{ e.years }}</p>
       <div class="entry__body">
-        <p class="entry__title">{{ e.course or e.role[lang] }}</p>
-        <p class="entry__meta entry__meta--stack">{% if e.course %}<span class="f">{{ e.role[lang] }}</span>{% endif %}{% if e.programme %}<span class="f">{{ e.programme }}</span>{% endif %}<span class="f">{{ e.institution }}</span>{% if e.hours %}<span class="f">{{ e.hours }} {{ t.teaching.hours }}</span>{% endif %}</p>
+        <p class="entry__title"{% if e.course %}{{ lang_attr(e.lang or 'es') }}{% endif %}>{{ e.course or e.role[lang] }}</p>
+        <p class="entry__meta entry__meta--stack">{% if e.course %}<span class="f">{{ e.role[lang] }}</span>{% endif %}{% if e.programme %}<span class="f"{{ lang_attr(e.lang or 'es') }}>{{ e.programme }}</span>{% endif %}<span class="f">{{ e.institution }}</span>{% if e.hours %}<span class="f">{{ e.hours }} {{ t.teaching.hours }}</span>{% endif %}</p>
       </div>
     </li>
     {% endfor %}
@@ -137,7 +137,7 @@
     <li class="entry entry--teach">
       <p class="entry__when">{{ e.years | join(', ') }}</p>
       <div class="entry__body">
-        <p class="entry__title">{{ e.panel_title or e.of }}</p>
+        <p class="entry__title"{{ lang_attr(e.lang or 'es') }}>{{ e.panel_title or e.of }}</p>
         <p class="entry__meta entry__meta--stack">{% if e.panel_title %}<span class="f">{{ e.of }}</span>{% endif %}<span class="f">{{ e.role[lang] }}</span>{% if e.convened_with %}<span class="f">{{ t.service.with_label }} {{ authors(e.convened_with) }}</span>{% endif %}<span class="f">{{ e.org }}</span></p>
       </div>
     </li>

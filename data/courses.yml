@@ -509,11 +509,12 @@
       medium: Transcript
       site: ''
     - kind: podcast
-      url: https://halabedi.eus/ciencia-catherine-dignazio-la-cuantificacion-de-la-informacion-puede-ser-y-es-violencia-pero-tambien-tiene-el-potencial-de-ser-liberadora/
+      url: https://web.archive.org/web/20260117043947/https://halabedi.eus/ciencia-catherine-dignazio-la-cuantificacion-de-la-informacion-puede-ser-y-es-violencia-pero-tambien-tiene-el-potencial-de-ser-liberadora/
       creator: D'Ignazio, C.
       date: n.d.
       title: La cuantificación de la información puede ser y es violencia, pero también tiene el potencial
         de ser liberadora
+      lang: es
       medium: Interview
       site: Hala Bedi
     - kind: podcast
@@ -658,6 +659,7 @@
         authors:
         - Platero, L. R.
         title: ¿Es el análisis interseccional una metodología feminista y queer?
+        lang: es
         container: 'Otras formas de (re)conocer: Reflexiones, herramientas y aplicaciones desde la investigación
           feminista'
         editors:
@@ -674,6 +676,7 @@
         authors:
         - Radi, B.
         title: 'Políticas del conocimiento: Hacia una epistemología trans*'
+        lang: es
         container: 'Los mil pequeños sexos: Intervenciones críticas sobre políticas de género y sexualidades'
         editors:
         - López Seoane, M.
@@ -687,7 +690,8 @@
           de género'
         venue: Revista Argentina de Ciencia Política
         issue: 26
-        doi: 10.62174/racp.6658
+        url: https://publicaciones.sociales.uba.ar/index.php/revistaargentinacienciapolitica/article/view/6658
+        lang: es
       - type: article
         year: 2009
         authors:
@@ -778,6 +782,7 @@
         year: 2009
         authors: ["Bosque, I.", "Gutiérrez-Rexach, J."]
         title: '¿Qué es la sintaxis? Caracterización y bases empíricas'
+        lang: es
         container: Fundamentos de sintaxis formal
         publisher: Akal
         pages: 11-27
@@ -799,6 +804,7 @@
         year: 2009
         authors: ["Bosque, I.", "Gutiérrez-Rexach, J."]
         title: '¿Qué es la sintaxis? Caracterización y bases empíricas'
+        lang: es
         container: Fundamentos de sintaxis formal
         publisher: Akal
         pages: 28-53
@@ -816,6 +822,7 @@
         year: 2015
         authors: ["Lorenzo, G."]
         title: Gramática generativa
+        lang: es
         container: Enciclopedia de lingüística hispánica
         editors: ["Gutiérrez-Rexach, J."]
         publisher: Routledge
@@ -834,6 +841,7 @@
         year: 2022
         authors: ["Mendívil-Giró, J.-L."]
         title: Deconstruyendo las funciones sintácticas
+        lang: es
         venue: Revista de Gramática Orientada a las Competencias
         volume: '4'
         issue: 1
@@ -851,6 +859,7 @@
         year: 2021
         authors: ["Ibarretxe-Antuñano, I.", "Valenzuela, J."]
         title: 'Lingüística y cognición: el lenguaje desde la lingüística cognitiva'
+        lang: es
         container: Lenguaje y cognición
         publisher: Síntesis
         pages: 11-42
@@ -859,13 +868,14 @@
   page: course_cb
   teaching_id: upcb-espanol-secretariado
   title: 'Língua Estrangeira B I - Espanhol'
+  lang: pt
   institution: Universidade Politécnica de Castelo Branco
   detail:
     en: 'Four sessions I taught as a guest lecturer in Língua Estrangeira B I - Espanhol, the first-year
       Spanish course of the Licenciatura em Secretariado at the Universidade Politécnica de Castelo Branco,
       for students in their first semester of Spanish. All four follow Inês, a Portuguese Secretariado
       student on a placement at Rayana, a fictional company in Badajoz. The first two work on describing
-      people, families and the workplace, with gender and LGTBQ+ diversity as the theme; the other two on
+      people, families and the workplace, with gender and LGBTQ+ diversity as the theme; the other two on
       choosing a restaurant for the office Christmas party, booking it and inviting the team.'
     es: 'Cuatro sesiones que impartí como profesora invitada en Língua Estrangeira B I - Espanhol, asignatura
       de español de primer curso de la Licenciatura em Secretariado de la Universidade Politécnica de Castelo
