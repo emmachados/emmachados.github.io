@@ -2,8 +2,8 @@
   name: openphon
   repo: https://github.com/emmachados/openphon
   status:
-    en: Release candidate 0.1.0-rc.5
-    es: Versión candidata 0.1.0-rc.5
+    en: Release candidate 0.1.0-rc.6
+    es: Versión candidata 0.1.0-rc.6
   licence: Apache-2.0
   summary:
     en: >-
@@ -19,7 +19,7 @@
       analysis runs on the device, in a Rust core that takes Praat's settings
       as its defaults. The measurements have been compared with Praat 6.1.38
       on synthesized signals and on an evaluation set of 192 public Spanish
-      recordings, where, at the tested settings, voicing decisions agree on 96.24% of frames and the median F0 difference is 0.32 Hz. These figures measure agreement with Praat under those conditions. An iOS version can be built from the
+      recordings, where, at the tested settings, voicing decisions agree on 95.73% of frames and the median F0 difference is 0.31 Hz. These figures measure agreement with Praat under those conditions. An iOS version can be built from the
       source but is not distributed.
     es: >-
       Aplicación para hacer análisis fonético en teléfonos y tablets Android.
@@ -37,7 +37,7 @@
       programado en Rust que toma como valores predeterminados los de Praat.
       Las mediciones se han contrastado con las de esa misma referencia, Praat
       6.1.38, en señales sintéticas y en un conjunto de evaluación de 192
-      grabaciones públicas en español: con los parámetros probados, la decisión entre trama sonora y sorda coincide en el 96,24 % de las tramas y la diferencia mediana de f0 es de 0,32 Hz. Esas cifras miden la concordancia con Praat en esas condiciones. Por ahora solo se distribuye para Android, aunque la versión
+      grabaciones públicas en español: con los parámetros probados, la decisión entre trama sonora y sorda coincide en el 95,73 % de las tramas y la diferencia mediana de f0 es de 0,31 Hz. Esas cifras miden la concordancia con Praat en esas condiciones. Por ahora solo se distribuye para Android, aunque la versión
       para iOS puede compilarse desde el código fuente.
   shots:
     - file: openphon-analysis.webp
